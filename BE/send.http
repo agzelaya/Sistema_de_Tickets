@@ -1,0 +1,15 @@
+### Test API redmine
+@host = http://10.36.125.80
+@key = 68133da1a071a3c52bb477959f493513694e9a0d
+### Send issue
+POST {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}
+Content-Type: application/xml
+
+<issue>
+  <project_id>gti-0868-0498</project_id>
+  <tracker_id>1</tracker_id>
+  <status_id>1</status_id>
+  <priority_id>2</priority_id>
+  <subject>PRUEBA DE CREACION</subject>
+  <description>Este es un comentario de prueba desde VS Code.</description>
+</issue>
