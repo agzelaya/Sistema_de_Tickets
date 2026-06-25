@@ -640,26 +640,36 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect3">
 <h4 id="_descripción">3.1.1. <span class="icon"><i class="fa fa-info"></i></span> Descripción</h4>
 <div class="paragraph">
-<p><strong>Redmine</strong> es ..</p>
+<p><strong>Redmine</strong> es una aplicación web flexible para la gestión de proyectos. Escrita utilizando el framework Ruby on Rails, es multiplataforma y compatible con múltiples bases de datos.</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="_licencia">3.1.2. <span class="icon"><i class="fa fa-copyright"></i></span> Licencia</h4>
 <div class="paragraph">
-<p>&#8230;&#8203;</p>
+<p>Redmine es de código abierto y se distribuye bajo los términos de la <strong>Licencia Pública General GNU v2 (GPL)</strong>.</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="_desarrollo">3.1.3. <span class="icon"><i class="fa fa-gear"></i></span> Desarrollo</h4>
 <div class="sect4">
 <h5 id="_backend">3.1.3.1. <span class="icon"><i class="fa fa-server"></i></span> BACKEND</h5>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 3:</strong> Puede solicitar acceso al servidor del instructor, para usarlo de servidor de <strong>BACKEND</strong>, si <strong class="red">NO</strong> desea realizar los pasos del <strong>BACKEND</strong> y aceptar su respectiva penalización.</p>
-</div>
 <div class="sect5">
 <h6 id="_instalación"><span class="icon"><i class="fa fa-download"></i></span> Instalación</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
+<div class="sect6">
+<h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior
+sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt install postgresql -y
+sudo apt install redmine-pgsql -y
+
+
+#se puede usar el comando
+su -
+# para no tener que usar sudo en cada comando, pero se debe tener cuidado con los comandos que se ejecuten como root</code></pre>
+</div>
+</div>
 </div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
@@ -669,26 +679,35 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/instalación_backend.png" alt="instalación backend" width="1000">
+<img src="imagenes/my-images/redmine_install01.png" alt="redmine install01" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_install02.png" alt="redmine install02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_install04.png" alt="redmine install04" width="1000">
 </div>
 </div>
 </li>
 </ul>
 </div>
 </div>
-<div class="sect6">
-<h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior</code></pre>
-</div>
-</div>
-</div>
 </div>
 <div class="sect5">
 <h6 id="_configuración"><span class="icon"><i class="fa fa-wrench"></i></span> Configuración</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
+<div class="sect6">
+<h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Seguir los pasos mostrados en las capturas de pantalla para configurar el redmine al utilizar en la instalación el comando:
+
+sudo apt install postgresql -y</code></pre>
+</div>
+</div>
 </div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_2"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
@@ -698,36 +717,22 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/configuracion_backend.png" alt="configuracion backend" width="1000">
+<img src="imagenes/my-images/redmine_install03.01.png" alt="redmine install03.01" width="1000">
 </div>
 </div>
-</li>
-</ul>
-</div>
-</div>
-<div class="sect6">
-<h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">comandos para instalar configurar el aplicativo de tickets</code></pre>
-</div>
-</div>
-</div>
-</div>
-<div class="sect5">
-<h6 id="_ejecución"><span class="icon"><i class="fa fa-terminal"></i></span> Ejecución</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
-<div class="sect6">
-<h7 id="_captura_de_pantalla_3"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
-<div class="ulist">
-<ul>
-<li>
-<p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/ejecucion_backend.png" alt="ejecucion backend" width="1000">
+<img src="imagenes/my-images/redmine_install03.02.png" alt="redmine install03.02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_install03.03.png" alt="redmine install03.03" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_install03.04.png" alt="redmine install03.04" width="1000">
 </div>
 </div>
 </li>
@@ -738,25 +743,23 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <h7 id="_instrucciones_3"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">comandos para ejecutar el aplicativo de tickets</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Debian como se muestra en la imagen para poder acceder a Redmine fuera de la máquina virtual. Se recomienda apagar la máquina virtual previamente.
+
+Configuración (Modo Experto) &gt; Red &gt; Adaptador 1 &gt; Modo de acceso: Adaptador puente &gt; Aceptar
+
+Iniciar Debian</code></pre>
 </div>
 </div>
-</div>
-</div>
-<div class="sect5">
-<h6 id="_verificación"><span class="icon"><i class="fa fa-check"></i></span> Verificación</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 6:</strong> Evidenciar la versión del Sistema Operativo y aplicación en una(s) captura(s) de pantalla(s)</p>
 </div>
 <div class="sect6">
-<h7 id="_captura_de_pantalla_4"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<h7 id="_captura_de_pantalla_3"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
 <li>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/verificacion_os_y_app.png" alt="verificacion os y app" width="1000">
+<img src="imagenes/my-images/debian_config.png" alt="debian config" width="1000">
 </div>
 </div>
 </li>
@@ -767,9 +770,123 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
-# comando para verificar la versión de redmine</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes</code></pre>
 </div>
+</div>
+</div>
+<div class="sect6">
+<h7 id="_captura_de_pantalla_4"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<div class="ulist">
+<ul>
+<li>
+<p>Evidencia</p>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_01.png" alt="redmine 01" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_02.png" alt="redmine 02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_03.png" alt="redmine 03" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_04.png" alt="redmine 04" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_05.png" alt="redmine 05" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_06.png" alt="redmine 06" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_07.png" alt="redmine 07" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_08.png" alt="redmine 08" width="1000">
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect5">
+<h6 id="_ejecución"><span class="icon"><i class="fa fa-terminal"></i></span> Ejecución</h6>
+<div class="sect6">
+<h7 id="_instrucciones_5"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># comandos para ejecutar el aplicativo de tickets
+cd /usr/share/redmine
+ip a
+sudo bundle exec rails server -e production
+
+# Nota: hacer la configuración del Debian, para poder acceder a Redmine fuera de la máquina virtual.
+
+Acceder a la URL: http://ip_debian:3000</code></pre>
+</div>
+</div>
+</div>
+<div class="sect6">
+<h7 id="_captura_de_pantalla_5"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<div class="ulist">
+<ul>
+<li>
+<p>Evidencia</p>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_ejecucion01.png" alt="redmine ejecucion01" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_ejecucion02.png" alt="redmine ejecucion02" width="1000">
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect5">
+<h6 id="_verificación"><span class="icon"><i class="fa fa-check"></i></span> Verificación</h6>
+<div class="sect6">
+<h7 id="_instrucciones_6"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
+sudo apt policy redmine</code></pre>
+</div>
+</div>
+</div>
+<div class="sect6">
+<h7 id="_captura_de_pantalla_6"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<div class="ulist">
+<ul>
+<li>
+<p>Evidencia</p>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/redmine_version.png" alt="redmine version" width="1000">
+</div>
+</div>
+</li>
+</ul>
 </div>
 </div>
 </div>
@@ -784,7 +901,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect5">
 <h6 id="_descripción_2"><span class="icon"><i class="fa fa-info"></i></span> Descripción</h6>
 <div class="paragraph">
-<p><strong>API</strong> es ..</p>
+<p><strong>API</strong> (Interfaz de Programación de Aplicaciones) es una interfaz que permite a aplicaciones externas interactuar con el sistema. A través de ella, se pueden realizar operaciones como en nuestro caso crear o listar peticiones (issues) sin necesidad de usar la interfaz web.</p>
 </div>
 </div>
 <div class="sect5">
@@ -793,12 +910,6 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <ul>
 <li>
 <p><span class="icon"><i class="fa fa-plug"></i></span> <a href="https://marketplace.visualstudio.com/items?itemName=humao.rest-client">REST Client - Extensión de Visual Studio Code</a></p>
-</li>
-<li>
-<p>u otro que se desee utilizar que sea similar a <a href="https://www.postman.com/">Postman</a></p>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 5:</strong> En el caso de usar otro cliente para las pruebas, favor documentar los pasos necesarios para realizar la prueba en su totalidad.</p>
-</div>
 </li>
 </ul>
 </div>
@@ -814,9 +925,13 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-html hljs" data-lang="html">### Test API redmine
-@key = ...
+
+# host cambiar por ip de debian usado anterior, usar ip a para verificar
+@host = http://192.168.0.20:3000
+# api key de redmine mostrado en pasos anteriores
+@key = 1d0877e27c9074c22487d9af65d3dc34f482c3fc
 ### List issues
-GET https://npr3s.com/control/projects/...</code></pre>
+GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 </div>
 </li>
@@ -824,14 +939,14 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_captura_de_pantalla_5"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<h7 id="_captura_de_pantalla_7"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
 <li>
 <p><span class="icon"><i class="fa fa-gear"></i></span> list.http</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/api_test_01.png" alt="api test 01" width="1000">
+<img src="imagenes/my-images/api_01.png" alt="api 01" width="1000">
 </div>
 </div>
 </li>
@@ -850,9 +965,22 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-html hljs" data-lang="html">### Test API redmine
-@key = ...
+# host cambiar por ip de debian usado anterior, usar ip a para verificar
+@host = http://192.168.0.20:3000
+# api key de redmine mostrado en pasos anteriores
+@key = 1d0877e27c9074c22487d9af65d3dc34f482c3fc
 ### Send issue
-POST https://npr3s.com/control/projects/...</code></pre>
+POST {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}
+Content-Type: application/xml
+
+&lt;issue&gt;
+  &lt;project_id&gt;gti-0868-0498&lt;/project_id&gt;
+  &lt;tracker_id&gt;1&lt;/tracker_id&gt;
+  &lt;status_id&gt;1&lt;/status_id&gt;
+  &lt;priority_id&gt;2&lt;/priority_id&gt;
+  &lt;subject&gt;PRUEBA DE CREACION&lt;/subject&gt;
+  &lt;description&gt;Este es un comentario de prueba desde VS Code.&lt;/description&gt;
+&lt;/issue&gt;</code></pre>
 </div>
 </div>
 </li>
@@ -860,14 +988,14 @@ POST https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_captura_de_pantalla_6"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<h7 id="_captura_de_pantalla_8"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
 <li>
 <p><span class="icon"><i class="fa fa-gear"></i></span> send.http</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/api_test_02.png" alt="api test 02" width="1000">
+<img src="imagenes/my-images/api_02.png" alt="api 02" width="1000">
 </div>
 </div>
 </li>
@@ -886,9 +1014,13 @@ POST https://npr3s.com/control/projects/...</code></pre>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-html hljs" data-lang="html">### Test API redmine
-@key = ...
+
+# host cambiar por ip de debian usado anterior, usar ip a para verificar
+@host = http://192.168.0.20:3000
+# api key de redmine mostrado en pasos anteriores
+@key = 1d0877e27c9074c22487d9af65d3dc34f482c3fc
 ### List issues
-GET https://npr3s.com/control/projects/...</code></pre>
+GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 </div>
 </li>
@@ -896,22 +1028,22 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_captura_de_pantalla_7"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<h7 id="_captura_de_pantalla_9"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
 <li>
 <p><span class="icon"><i class="fa fa-gear"></i></span> list.http</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/api_test_03.png" alt="api test 03" width="1000">
+<img src="imagenes/my-images/api_03.png" alt="api 03" width="1000">
 </div>
 </div>
 </li>
 <li>
-<p><span class="icon"><i class="fa fa-ticket"></i></span> <a href="https://npr3s.com/control/projects/gti-0868-0498/issues">Peticiones en Proyecto gti-0868-0498 de Redmine</a></p>
+<p><span class="icon"><i class="fa fa-ticket"></i></span> <a href="http://192.168.0.20:3000/projects/gti-0868-0498/issues">Peticiones en Proyecto gti-0868-0498 de Redmine</a></p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/api_test_04.png" alt="api test 04" width="1000">
+<img src="imagenes/my-images/api_04.png" alt="api 04" width="1000">
 </div>
 </div>
 </li>
@@ -958,7 +1090,7 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <div class="sect5">
 <h6 id="_prueba_de_envió_2"><span class="icon"><i class="fa fa-send"></i></span> Prueba de envió</h6>
 <div class="sect6">
-<h7 id="_captura_de_pantalla_8"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<h7 id="_captura_de_pantalla_10"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
 <li>
@@ -976,7 +1108,7 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <div class="sect5">
 <h6 id="_verificación_de_envió"><span class="icon"><i class="fa fa-list"></i></span> Verificación de envió</h6>
 <div class="sect6">
-<h7 id="_captura_de_pantalla_9"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
+<h7 id="_captura_de_pantalla_11"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
 <li>
@@ -1045,19 +1177,27 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <h5 id="_proyecto_12">3.1.4.1. <span class="icon"><i class="fa fa-book"></i></span> Proyecto 1/2</h5>
 <div class="sect5">
 <h6 id="_creación"><span class="icon"><i class="fa fa-plus"></i></span> Creación</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
+
 </div>
 <div class="sect5">
-<h6 id="_captura_de_pantalla_10"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
+<h6 id="_captura_de_pantalla_12"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
 <div class="ulist">
 <ul>
 <li>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/creacion_de_proyecto.png" alt="creacion de proyecto" width="1000">
+<img src="imagenes/my-images/gestion_01.png" alt="gestion 01" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_01.02.png" alt="gestion 01.02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_01.03.png" alt="gestion 01.03" width="1000">
 </div>
 </div>
 </li>
@@ -1069,51 +1209,7 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <h5 id="_peticiones">3.1.4.2. <span class="icon"><i class="fa fa-ticket"></i></span> Peticiones</h5>
 <div class="sect5">
 <h6 id="_ver"><span class="icon"><i class="fa fa-eye"></i></span> Ver</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
-</div>
-<div class="sect5">
-<h6 id="_captura_de_pantalla_11"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
-<div class="ulist">
-<ul>
-<li>
-<p>Evidencia</p>
-<div class="imageblock text-center">
-<div class="content">
-<img src="imagenes/ver_peticiones.png" alt="ver peticiones" width="1000">
-</div>
-</div>
-</li>
-</ul>
-</div>
-</div>
-<div class="sect5">
-<h6 id="_modificar"><span class="icon"><i class="fa fa-edit"></i></span> Modificar</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
-</div>
-<div class="sect5">
-<h6 id="_captura_de_pantalla_12"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
-<div class="ulist">
-<ul>
-<li>
-<p>Evidencia</p>
-<div class="imageblock text-center">
-<div class="content">
-<img src="imagenes/modificar_peticiones.png" alt="modificar peticiones" width="1000">
-</div>
-</div>
-</li>
-</ul>
-</div>
-</div>
-<div class="sect5">
-<h6 id="_priorizar"><span class="icon"><i class="fa fa-star"></i></span> Priorizar</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
+
 </div>
 <div class="sect5">
 <h6 id="_captura_de_pantalla_13"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
@@ -1123,7 +1219,17 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/priorizar_peticiones.png" alt="priorizar peticiones" width="1000">
+<img src="imagenes/my-images/gestion_02.png" alt="gestion 02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_02.01.png" alt="gestion 02.01" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_02.0200.png" alt="gestion 02.0200" width="1000">
 </div>
 </div>
 </li>
@@ -1131,10 +1237,8 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_trabajo"><span class="icon"><i class="fa fa-wrench"></i></span> Trabajo</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
+<h6 id="_modificar"><span class="icon"><i class="fa fa-edit"></i></span> Modificar</h6>
+
 </div>
 <div class="sect5">
 <h6 id="_captura_de_pantalla_14"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
@@ -1144,7 +1248,22 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/trabajo_peticiones.png" alt="trabajo peticiones" width="1000">
+<img src="imagenes/my-images/gestion_02.0201.png" alt="gestion 02.0201" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_02.0202.png" alt="gestion 02.0202" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_05.png" alt="gestion 05" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_06.png" alt="gestion 06" width="1000">
 </div>
 </div>
 </li>
@@ -1152,10 +1271,8 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_eliminar"><span class="icon"><i class="fa fa-trash"></i></span> Eliminar</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
+<h6 id="_priorizar"><span class="icon"><i class="fa fa-star"></i></span> Priorizar</h6>
+
 </div>
 <div class="sect5">
 <h6 id="_captura_de_pantalla_15"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
@@ -1165,7 +1282,45 @@ GET https://npr3s.com/control/projects/...</code></pre>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/eliminar_peticiones.png" alt="eliminar peticiones" width="1000">
+<img src="imagenes/my-images/gestion_03.png" alt="gestion 03" width="1000">
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect5">
+<h6 id="_trabajo"><span class="icon"><i class="fa fa-wrench"></i></span> Trabajo</h6>
+
+</div>
+<div class="sect5">
+<h6 id="_captura_de_pantalla_16"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
+<div class="ulist">
+<ul>
+<li>
+<p>Evidencia</p>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_04.png" alt="gestion 04" width="1000">
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect5">
+<h6 id="_eliminar"><span class="icon"><i class="fa fa-trash"></i></span> Eliminar</h6>
+
+</div>
+<div class="sect5">
+<h6 id="_captura_de_pantalla_17"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
+<div class="ulist">
+<ul>
+<li>
+<p>Evidencia</p>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_07.png" alt="gestion 07" width="1000">
 </div>
 </div>
 </li>
@@ -1182,14 +1337,14 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_captura_de_pantalla_16"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
+<h6 id="_captura_de_pantalla_18"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
 <div class="ulist">
 <ul>
 <li>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/modificar_proyecto.png" alt="modificar proyecto" width="1000">
+<img src="imagenes/my-images/modificar_proyecto.png" alt="modificar proyecto" width="1000">
 </div>
 </div>
 </li>
@@ -1203,14 +1358,14 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_captura_de_pantalla_17"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
+<h6 id="_captura_de_pantalla_19"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
 <div class="ulist">
 <ul>
 <li>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/eliminar_proyecto.png" alt="eliminar proyecto" width="1000">
+<img src="imagenes/my-images/eliminar_proyecto.png" alt="eliminar proyecto" width="1000">
 </div>
 </div>
 </li>
@@ -1275,7 +1430,7 @@ GET https://npr3s.com/control/projects/...</code></pre>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-06-10 10:03:58 -0600
+Last updated 2026-06-25 11:35:37 -0600
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.3/highlight.min.js"></script>
