@@ -1,6 +1,8 @@
 ### Test API redmine
-@host = http://10.36.125.80
-@key = 68133da1a071a3c52bb477959f493513694e9a0d
+# host cambiar por ip de debian usado anterior, usar ip a para verificar
+@host = http://192.168.0.20:3000
+# api key de redmine mostrado en pasos anteriores
+@key = 1d0877e27c9074c22487d9af65d3dc34f482c3fc
 ### Send issue
 POST {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}
 Content-Type: application/xml
