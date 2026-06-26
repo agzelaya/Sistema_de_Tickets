@@ -656,22 +656,6 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect5">
 <h6 id="_instalación"><span class="icon"><i class="fa fa-download"></i></span> Instalación</h6>
 <div class="sect6">
-<h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior
-sudo apt update &amp;&amp; sudo apt upgrade -y
-sudo apt install postgresql -y
-sudo apt install redmine-pgsql -y
-
-
-#se puede usar el comando
-su -
-# para no tener que usar sudo en cada comando, pero se debe tener cuidado con los comandos que se ejecuten como root</code></pre>
-</div>
-</div>
-</div>
-<div class="sect6">
 <h7 id="_captura_de_pantalla"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
@@ -696,19 +680,25 @@ su -
 </ul>
 </div>
 </div>
+<div class="sect6">
+<h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior
+sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt install postgresql -y
+sudo apt install redmine-pgsql -y
+
+
+#se puede usar el comando
+su -
+# para no tener que usar sudo en cada comando, pero se debe tener cuidado con los comandos que se ejecuten como root</code></pre>
+</div>
+</div>
+</div>
 </div>
 <div class="sect5">
 <h6 id="_configuración"><span class="icon"><i class="fa fa-wrench"></i></span> Configuración</h6>
-<div class="sect6">
-<h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Seguir los pasos mostrados en las capturas de pantalla para configurar el redmine al utilizar en la instalación el comando:
-
-sudo apt install postgresql -y</code></pre>
-</div>
-</div>
-</div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_2"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -740,14 +730,12 @@ sudo apt install postgresql -y</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_instrucciones_3"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Debian como se muestra en la imagen para poder acceder a Redmine fuera de la máquina virtual. Se recomienda apagar la máquina virtual previamente.
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Seguir los pasos mostrados en las capturas de pantalla para configurar el redmine al utilizar en la instalación el comando:
 
-Configuración (Modo Experto) &gt; Red &gt; Adaptador 1 &gt; Modo de acceso: Adaptador puente &gt; Aceptar
-
-Iniciar Debian</code></pre>
+sudo apt install postgresql -y</code></pre>
 </div>
 </div>
 </div>
@@ -767,10 +755,14 @@ Iniciar Debian</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<h7 id="_instrucciones_3"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Debian como se muestra en la imagen para poder acceder a Redmine fuera de la máquina virtual. Se recomienda apagar la máquina virtual previamente.
+
+Configuración (Modo Experto) &gt; Red &gt; Adaptador 1 &gt; Modo de acceso: Adaptador puente &gt; Aceptar
+
+Iniciar Debian</code></pre>
 </div>
 </div>
 </div>
@@ -824,24 +816,17 @@ Iniciar Debian</code></pre>
 </ul>
 </div>
 </div>
+<div class="sect6">
+<h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes</code></pre>
+</div>
+</div>
+</div>
 </div>
 <div class="sect5">
 <h6 id="_ejecución"><span class="icon"><i class="fa fa-terminal"></i></span> Ejecución</h6>
-<div class="sect6">
-<h7 id="_instrucciones_5"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># comandos para ejecutar el aplicativo de tickets
-cd /usr/share/redmine
-ip a
-sudo bundle exec rails server -e production
-
-# Nota: hacer la configuración del Debian, para poder acceder a Redmine fuera de la máquina virtual.
-
-Acceder a la URL: http://ip_debian:3000</code></pre>
-</div>
-</div>
-</div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_5"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -862,18 +847,24 @@ Acceder a la URL: http://ip_debian:3000</code></pre>
 </ul>
 </div>
 </div>
+<div class="sect6">
+<h7 id="_instrucciones_5"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># comandos para ejecutar el aplicativo de tickets
+cd /usr/share/redmine
+ip a
+sudo bundle exec rails server -e production
+
+# Nota: hacer la configuración del Debian, para poder acceder a Redmine fuera de la máquina virtual.
+
+Acceder a la URL: http://ip_debian:3000</code></pre>
+</div>
+</div>
+</div>
 </div>
 <div class="sect5">
 <h6 id="_verificación"><span class="icon"><i class="fa fa-check"></i></span> Verificación</h6>
-<div class="sect6">
-<h7 id="_instrucciones_6"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
-sudo apt policy redmine</code></pre>
-</div>
-</div>
-</div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_6"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -887,6 +878,15 @@ sudo apt policy redmine</code></pre>
 </div>
 </li>
 </ul>
+</div>
+</div>
+<div class="sect6">
+<h7 id="_instrucciones_6"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
+sudo apt policy redmine</code></pre>
+</div>
 </div>
 </div>
 </div>
@@ -1187,6 +1187,11 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
+<img src="imagenes/my-images/gestion_00.png" alt="gestion 00" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
 <img src="imagenes/my-images/gestion_01.png" alt="gestion 01" width="1000">
 </div>
 </div>
@@ -1227,11 +1232,6 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <img src="imagenes/my-images/gestion_02.01.png" alt="gestion 02.01" width="1000">
 </div>
 </div>
-<div class="imageblock text-center">
-<div class="content">
-<img src="imagenes/my-images/gestion_02.0200.png" alt="gestion 02.0200" width="1000">
-</div>
-</div>
 </li>
 </ul>
 </div>
@@ -1246,6 +1246,11 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <ul>
 <li>
 <p>Evidencia</p>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_02.0200.png" alt="gestion 02.0200" width="1000">
+</div>
+</div>
 <div class="imageblock text-center">
 <div class="content">
 <img src="imagenes/my-images/gestion_02.0201.png" alt="gestion 02.0201" width="1000">
@@ -1264,6 +1269,11 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <div class="imageblock text-center">
 <div class="content">
 <img src="imagenes/my-images/gestion_06.png" alt="gestion 06" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_06.02.png" alt="gestion 06.02" width="1000">
 </div>
 </div>
 </li>
@@ -1323,6 +1333,16 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <img src="imagenes/my-images/gestion_07.png" alt="gestion 07" width="1000">
 </div>
 </div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_07.02.png" alt="gestion 07.02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_07.03.png" alt="gestion 07.03" width="1000">
+</div>
+</div>
 </li>
 </ul>
 </div>
@@ -1332,9 +1352,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <h5 id="_proyecto_22">3.1.4.3. <span class="icon"><i class="fa fa-book"></i></span> Proyecto 2/2</h5>
 <div class="sect5">
 <h6 id="_modificar_2"><span class="icon"><i class="fa fa-edit"></i></span> Modificar</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
+
 </div>
 <div class="sect5">
 <h6 id="_captura_de_pantalla_18"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
@@ -1344,7 +1362,27 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/my-images/modificar_proyecto.png" alt="modificar proyecto" width="1000">
+<img src="imagenes/my-images/gestion_08.png" alt="gestion 08" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_08.02.png" alt="gestion 08.02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_08.03.png" alt="gestion 08.03" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_08.04.png" alt="gestion 08.04" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_08.05.png" alt="gestion 08.05" width="1000">
 </div>
 </div>
 </li>
@@ -1353,9 +1391,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 <div class="sect5">
 <h6 id="_eliminar_2"><span class="icon"><i class="fa fa-trash"></i></span> Eliminar</h6>
-<div class="paragraph">
-<p><span class="icon"><i class="fa fa-warning"></i></span> <strong class="black yellow-background">NOTA 4:</strong> Aquí va(n) una(s) captura(s) de pantalla(s)</p>
-</div>
+
 </div>
 <div class="sect5">
 <h6 id="_captura_de_pantalla_19"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h6>
@@ -1365,7 +1401,27 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <p>Evidencia</p>
 <div class="imageblock text-center">
 <div class="content">
-<img src="imagenes/my-images/eliminar_proyecto.png" alt="eliminar proyecto" width="1000">
+<img src="imagenes/my-images/gestion_08.png" alt="gestion 08" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_08.02.png" alt="gestion 08.02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_09.png" alt="gestion 09" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_09.02.png" alt="gestion 09.02" width="1000">
+</div>
+</div>
+<div class="imageblock text-center">
+<div class="content">
+<img src="imagenes/my-images/gestion_09.03.png" alt="gestion 09.03" width="1000">
 </div>
 </div>
 </li>
@@ -1392,19 +1448,19 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-hashtag"></i></span> 00000001</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-user"></i></span> Nombre de Alumno</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-hashtag"></i></span> 12241001</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-user"></i></span> Andrea Gabriela Zelaya Flores</p></td>
 <td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-percent"></i></span> 100%</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-hashtag"></i></span> 00000002</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-user"></i></span> &#8230;&#8203;</p></td>
-<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-percent"></i></span> 50%</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-hashtag"></i></span> 12151049</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-user"></i></span> Carlos Andres Espinal Baquedano</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-percent"></i></span> 100%</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-hashtag"></i></span> 0000000n</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-user"></i></span> Nombre de Alumno</p></td>
-<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-percent"></i></span> 0%</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-hashtag"></i></span> 12241079</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-user"></i></span> Tatiana Zuseth Garcia Ferrufino</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="icon"><i class="fa fa-percent"></i></span> 100%</p></td>
 </tr>
 </tbody>
 </table>
@@ -1417,7 +1473,10 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 <p><span class="icon"><i class="fa fa-link"></i></span> <a href="https://docs.asciidoctor.org/">Asciidoctor Documentation Home</a></p>
 </li>
 <li>
-<p>&#8230;&#8203;</p>
+<p><span class="icon"><i class="fa fa-link"></i></span> <a href="https://wiki.debian.org/Redmine">Debian Redmine Documentation</a></p>
+</li>
+<li>
+<p><span class="icon"><i class="fa fa-link"></i></span> <a href="https://www.redmine.org/projects/redmine/wiki/RedmineInstall">Redmine Documentation</a></p>
 </li>
 </ul>
 </div>
@@ -1430,7 +1489,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-06-25 11:35:37 -0600
+Last updated 2026-06-25 20:05:26 -0600
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.3/highlight.min.js"></script>
