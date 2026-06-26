@@ -820,7 +820,18 @@ Iniciar Debian</code></pre>
 <h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes mostradas anteriormente
+
+# cambiar contraseña de usuario admin
+Sign In &gt; Logearse con usuario: admin y contraseña: admin &gt; Cambiar contraseña &gt; Aplicar cambios
+
+#habilitar API Rest
+Administración &gt; Configuración &gt; API &gt; Habilitar REST web service &gt; Guardar
+
+#ver Api
+My account &gt; Show
+
+# La api va ser necesaria para pruebas de la API de Rest, y endpoints del front, con el fin de crear y listar las peticiones.</code></pre>
 </div>
 </div>
 </div>
@@ -853,10 +864,10 @@ Iniciar Debian</code></pre>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># comandos para ejecutar el aplicativo de tickets
 cd /usr/share/redmine
-ip a
+ip a # este muestra el ip_debian (ver imagenes)
 sudo bundle exec rails server -e production
 
-# Nota: hacer la configuración del Debian, para poder acceder a Redmine fuera de la máquina virtual.
+# Nota: hacer la configuración del Debian, explicado anteriormente, para poder acceder a Redmine fuera de la máquina virtual.
 
 Acceder a la URL: http://ip_debian:3000</code></pre>
 </div>
@@ -884,7 +895,9 @@ Acceder a la URL: http://ip_debian:3000</code></pre>
 <h7 id="_instrucciones_6"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#version de debian
+cat /etc/debian_version
+#version de redmine
 sudo apt policy redmine</code></pre>
 </div>
 </div>
@@ -1489,7 +1502,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-06-25 20:05:26 -0600
+Last updated 2026-06-25 20:38:43 -0600
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.3/highlight.min.js"></script>
