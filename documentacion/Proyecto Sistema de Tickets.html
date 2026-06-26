@@ -442,7 +442,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div id="toc" class="toc2">
 <div id="toctitle">Índice de Contenido</div>
 <ul class="sectlevel1">
-<li><a href="#_envió_de_tickets_por_medio_de_api_hacia_redmine">1. <span class="icon"><i class="fa fa-code"></i></span> Envió de Tickets por medio de API hacia Redmine</a>
+<li><a href="#_envío_de_tickets_por_medio_de_api_hacia_redmine">1. <span class="icon"><i class="fa fa-code"></i></span> Envío de Tickets por medio de API hacia Redmine</a>
 <ul class="sectlevel2">
 <li><a href="#_redmine">1.1. <span class="icon"><i class="fa fa-ticket"></i></span> Redmine</a>
 <ul class="sectlevel3">
@@ -473,7 +473,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </div>
 <div id="content">
 <div class="sect1">
-<h2 id="_envió_de_tickets_por_medio_de_api_hacia_redmine">1. <span class="icon"><i class="fa fa-code"></i></span> Envió de Tickets por medio de API hacia Redmine</h2>
+<h2 id="_envío_de_tickets_por_medio_de_api_hacia_redmine">1. <span class="icon"><i class="fa fa-code"></i></span> Envío de Tickets por medio de API hacia Redmine</h2>
 <div class="sectionbody">
 <div class="sect2">
 <h3 id="_redmine">1.1. <span class="icon"><i class="fa fa-ticket"></i></span> Redmine</h3>
@@ -549,12 +549,12 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Comandos para instalar Redmine en Debian GNU/Linux 13.2 o superior
 sudo apt update &amp;&amp; sudo apt upgrade -y
-sudo apt install postgresql -y # mirar imagenes de configuración Redmine
+sudo apt install postgresql -y # mirar imágenes de configuración de Redmine
 sudo apt install redmine-pgsql -y
 
-#se puede usar el comando
+# Se puede usar el comando
 su -
 # para no tener que usar sudo en cada comando, pero se debe tener cuidado con los comandos que se ejecuten como root</code></pre>
 </div>
@@ -617,18 +617,18 @@ su -
 <h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes mostradas anteriormente
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imágenes anteriores
 
-# cambiar contraseña de usuario admin
-Sign In &gt; Logearse con usuario: admin y contraseña: admin &gt; Cambiar contraseña &gt; Aplicar cambios
+# Cambiar contraseña del usuario admin
+Sign In &gt; iniciar sesión con usuario: admin y contraseña: admin &gt; Cambiar contraseña &gt; Aplicar cambios
 
-#habilitar API Rest
-Administración &gt; Configuración &gt; API &gt; Habilitar REST web service &gt; Guardar
+# habilitar API REST
+Administración &gt; Configuración &gt; API &gt; Habilitar servicio web REST &gt; Guardar
 
-#ver Api
+# Ver API
 My account &gt; Show
 
-# La api va ser necesaria para pruebas de la API de Rest, y endpoints del front, con el fin de crear y listar las peticiones.</code></pre>
+# La API será necesaria para las pruebas del servicio REST y los endpoints del front, con el fin de crear y listar las peticiones.</code></pre>
 </div>
 </div>
 </div>
@@ -670,12 +670,12 @@ Configuración (Modo Experto) &gt; Red &gt; Adaptador 1 &gt; Modo de acceso: Ada
 
 Iniciar Debian
 
-# comandos para ejecutar el aplicativo de tickets
+# Comandos para ejecutar el aplicativo de tickets
 cd /usr/share/redmine
-ip a # este muestra el ip_debian (ver imagenes)
+ip a # muestra la dirección IP de Debian (ver imágenes)
 sudo bundle exec rails server -e production
 
-# Nota: hacer la configuración del Debian, explicado anteriormente, para poder acceder a Redmine fuera de la máquina virtual.
+# Nota: haga la configuración de Debian explicada anteriormente para poder acceder a Redmine fuera de la máquina virtual.
 
 Acceder a la URL: http://ip_debian:3000</code></pre>
 </div>
@@ -703,9 +703,9 @@ Acceder a la URL: http://ip_debian:3000</code></pre>
 <h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#version de debian
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># versión de Debian
 cat /etc/debian_version
-#version de redmine
+# versión de Redmine
 sudo apt policy redmine</code></pre>
 </div>
 </div>
@@ -736,7 +736,7 @@ sudo apt policy redmine</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_listado_antes_de_la_prueba_de_envió"><span class="icon"><i class="fa fa-list"></i></span> Listado antes de la prueba de envió</h6>
+<h6 id="_listado_antes_de_la_prueba_de_envío"><span class="icon"><i class="fa fa-list"></i></span> Listado antes de la prueba de envío</h6>
 <div class="sect6">
 <h7 id="_código"><span class="icon"><i class="fa fa-code"></i></span> Código</h7>
 <div class="ulist">
@@ -776,7 +776,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_prueba_de_envió"><span class="icon"><i class="fa fa-send"></i></span> Prueba de envió</h6>
+<h6 id="_prueba_de_envío"><span class="icon"><i class="fa fa-send"></i></span> Prueba de envío</h6>
 <div class="sect6">
 <h7 id="_código_2"><span class="icon"><i class="fa fa-code"></i></span> Código</h7>
 <div class="ulist">
@@ -825,7 +825,7 @@ Content-Type: application/xml
 </div>
 </div>
 <div class="sect5">
-<h6 id="_listado_después_de_la_prueba_de_envió"><span class="icon"><i class="fa fa-list"></i></span> Listado después de la prueba de envió</h6>
+<h6 id="_listado_después_de_la_prueba_de_envío"><span class="icon"><i class="fa fa-list"></i></span> Listado después de la prueba de envío</h6>
 <div class="sect6">
 <h7 id="_código_3"><span class="icon"><i class="fa fa-code"></i></span> Código</h7>
 <div class="ulist">
@@ -915,7 +915,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_prueba_de_envió_2"><span class="icon"><i class="fa fa-send"></i></span> Prueba de envió</h6>
+<h6 id="_prueba_de_envío_2"><span class="icon"><i class="fa fa-send"></i></span> Prueba de envío</h6>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_8"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -933,7 +933,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 </div>
 <div class="sect5">
-<h6 id="_verificación_de_envió"><span class="icon"><i class="fa fa-list"></i></span> Verificación de envió</h6>
+<h6 id="_verificación_de_envío"><span class="icon"><i class="fa fa-list"></i></span> Verificación de envío</h6>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_9"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -1643,7 +1643,7 @@ export default App;</code></pre>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-06-25 21:33:47 -0600
+Last updated 2026-06-25 22:18:53 -0600
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.3/highlight.min.js"></script>
