@@ -656,22 +656,6 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect5">
 <h6 id="_instalación"><span class="icon"><i class="fa fa-download"></i></span> Instalación</h6>
 <div class="sect6">
-<h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior
-sudo apt update &amp;&amp; sudo apt upgrade -y
-sudo apt install postgresql -y
-sudo apt install redmine-pgsql -y
-
-
-#se puede usar el comando
-su -
-# para no tener que usar sudo en cada comando, pero se debe tener cuidado con los comandos que se ejecuten como root</code></pre>
-</div>
-</div>
-</div>
-<div class="sect6">
 <h7 id="_captura_de_pantalla"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
 <ul>
@@ -696,19 +680,25 @@ su -
 </ul>
 </div>
 </div>
+<div class="sect6">
+<h7 id="_instrucciones"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">#comandos para instalar el redmine en Debian GNU/Linux 13.2 o superior
+sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt install postgresql -y
+sudo apt install redmine-pgsql -y
+
+
+#se puede usar el comando
+su -
+# para no tener que usar sudo en cada comando, pero se debe tener cuidado con los comandos que se ejecuten como root</code></pre>
+</div>
+</div>
+</div>
 </div>
 <div class="sect5">
 <h6 id="_configuración"><span class="icon"><i class="fa fa-wrench"></i></span> Configuración</h6>
-<div class="sect6">
-<h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Seguir los pasos mostrados en las capturas de pantalla para configurar el redmine al utilizar en la instalación el comando:
-
-sudo apt install postgresql -y</code></pre>
-</div>
-</div>
-</div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_2"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -740,14 +730,12 @@ sudo apt install postgresql -y</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_instrucciones_3"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<h7 id="_instrucciones_2"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Debian como se muestra en la imagen para poder acceder a Redmine fuera de la máquina virtual. Se recomienda apagar la máquina virtual previamente.
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Seguir los pasos mostrados en las capturas de pantalla para configurar el redmine al utilizar en la instalación el comando:
 
-Configuración (Modo Experto) &gt; Red &gt; Adaptador 1 &gt; Modo de acceso: Adaptador puente &gt; Aceptar
-
-Iniciar Debian</code></pre>
+sudo apt install postgresql -y</code></pre>
 </div>
 </div>
 </div>
@@ -767,10 +755,14 @@ Iniciar Debian</code></pre>
 </div>
 </div>
 <div class="sect6">
-<h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<h7 id="_instrucciones_3"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Debian como se muestra en la imagen para poder acceder a Redmine fuera de la máquina virtual. Se recomienda apagar la máquina virtual previamente.
+
+Configuración (Modo Experto) &gt; Red &gt; Adaptador 1 &gt; Modo de acceso: Adaptador puente &gt; Aceptar
+
+Iniciar Debian</code></pre>
 </div>
 </div>
 </div>
@@ -824,24 +816,17 @@ Iniciar Debian</code></pre>
 </ul>
 </div>
 </div>
+<div class="sect6">
+<h7 id="_instrucciones_4"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># Configurar Redmine como se muestra en las imagenes</code></pre>
+</div>
+</div>
+</div>
 </div>
 <div class="sect5">
 <h6 id="_ejecución"><span class="icon"><i class="fa fa-terminal"></i></span> Ejecución</h6>
-<div class="sect6">
-<h7 id="_instrucciones_5"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># comandos para ejecutar el aplicativo de tickets
-cd /usr/share/redmine
-ip a
-sudo bundle exec rails server -e production
-
-# Nota: hacer la configuración del Debian, para poder acceder a Redmine fuera de la máquina virtual.
-
-Acceder a la URL: http://ip_debian:3000</code></pre>
-</div>
-</div>
-</div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_5"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -862,18 +847,24 @@ Acceder a la URL: http://ip_debian:3000</code></pre>
 </ul>
 </div>
 </div>
+<div class="sect6">
+<h7 id="_instrucciones_5"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"># comandos para ejecutar el aplicativo de tickets
+cd /usr/share/redmine
+ip a
+sudo bundle exec rails server -e production
+
+# Nota: hacer la configuración del Debian, para poder acceder a Redmine fuera de la máquina virtual.
+
+Acceder a la URL: http://ip_debian:3000</code></pre>
+</div>
+</div>
+</div>
 </div>
 <div class="sect5">
 <h6 id="_verificación"><span class="icon"><i class="fa fa-check"></i></span> Verificación</h6>
-<div class="sect6">
-<h7 id="_instrucciones_6"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
-sudo apt policy redmine</code></pre>
-</div>
-</div>
-</div>
 <div class="sect6">
 <h7 id="_captura_de_pantalla_6"><span class="icon"><i class="fa fa-picture-o"></i></span> Captura de pantalla</h7>
 <div class="ulist">
@@ -887,6 +878,15 @@ sudo apt policy redmine</code></pre>
 </div>
 </li>
 </ul>
+</div>
+</div>
+<div class="sect6">
+<h7 id="_instrucciones_6"><span class="icon"><i class="fa fa-terminal"></i></span> Instrucciones</h7>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cat /etc/debian_version
+sudo apt policy redmine</code></pre>
+</div>
 </div>
 </div>
 </div>
@@ -1489,7 +1489,7 @@ GET {{host}}/projects/gti-0868-0498/issues.xml?key={{key}}</code></pre>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-06-25 13:19:10 -0600
+Last updated 2026-06-25 20:05:26 -0600
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.3/highlight.min.js"></script>
