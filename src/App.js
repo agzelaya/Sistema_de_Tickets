@@ -144,7 +144,7 @@ function App() {
           </div>
           <textarea
             className="report-input"
-            placeholder="PRUEBA DESDE EL APP."
+            placeholder="Describe el problema que estás experimentando..."
             rows={6}
             value={comment}
             onChange={(e) => setComment(e.target.value)}
@@ -153,7 +153,6 @@ function App() {
             <button className="submit-btn" onClick={handleEnviarReporte}>
               Enviar reporte
             </button>
-            <button className="ok-btn">OK</button>
           </div>
         </section>
       </main>

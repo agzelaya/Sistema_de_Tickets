@@ -160,11 +160,6 @@
   color: #fff;
 }
 
-.ok-btn {
-  background: #0ea5e9;
-  color: #fff;
-}
-
 @media (max-width: 900px) {
   .App {
     flex-direction: column;
